@@ -40,15 +40,15 @@ Next, when you find a commit that has bad code, enter the following:
 
 You will then get the following output (obviously with different commit code):
 
-`Bisecting: 3 revisions left to test after this (roughly 2 steps)
-[1234abc567def82] Grab changes from develop`
+`Bisecting: 3 revisions left to test after this (roughly 2 steps)`
+`[1234abc567def82] Grab changes from develop`
 
 This narrows down your search of commits to find the first source of issue.
 Run the test as normal, and see if the test fails. If it does enter the following:
 
-`$ git bisect bad`
-Bisecting: 1 revision left to test after this (roughly 1 step)
-[bc593af78761b63da3a98e1813769e997d39bebe] [SALES-60] Create Automation Tests for Account Change`
+``$ git bisect bad``
+`Bisecting: 1 revision left to test after this (roughly 1 step)`
+`[bc593af78761b63da3a98e1813769e997d39bebe] [SALES-60] Create Automation Tests for Account Change``
 
 This will now give you the next commit that the system has narrowed down to you that can be tested.
 Repeat the above test, and if it fails enter (git bisect bad) to narrow down the results.
