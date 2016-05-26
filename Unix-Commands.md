@@ -1,5 +1,8 @@
 # grep
 
+To search using unix command, enter the following:
+
+`find / -type f -name File.java`
 Count occurrences of a specific word (e.g. Build)
 
 `grep -o 'build' pom.xml | wc -l`
@@ -34,6 +37,4 @@ commands can be piped:
 
 `INPUT | OUTPUT (note: piping can taks in two or more outputs e.g. INPUT | OUTPUT | OUTPUT )`
 
-To search using unix command, enter the following:
 
-`find / -type f -name File.java`
