@@ -58,11 +58,11 @@ Eventually, you will hit a test that will work, when you do enter the following:
 
 You will then get the following output
 
-`Author: Steven Stretton <someone@email.com>
-Date:   Fri Apr 1 16:19:38 2016 +0100
+`Author: Steven Stretton <someone@email.com>`
+`Date:   Fri Apr 1 16:19:38 2016 +0100`
 
-    [PRO-1] A simple Project
+    `[PRO-1] A simple Project`
 
-:040000 040000 123abc456def789fgh 123abc456def789fgh M	PageObjects
-:040000 040000 123abc456def789fgh 123abc456def789fgh M	Tests
-:040000 040000 123abc456def789fgh 123abc456def789fgh M	Util`
+`:040000 040000 123abc456def789fgh 123abc456def789fgh M	PageObjects`
+`:040000 040000 123abc456def789fgh 123abc456def789fgh M	Tests`
+`:040000 040000 123abc456def789fgh 123abc456def789fgh M	Util`
